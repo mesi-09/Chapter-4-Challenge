@@ -1,0 +1,7 @@
+com\mycompany\personaldiarymanager\gui\MainDashboardController.class
+com\mycompany\personaldiarymanager\gui\MainApp.class
+com\mycompany\personaldiarymanager\gui\EntryViewerController.class
+com\mycompany\personaldiarymanager\PersonalDiaryManager.class
+com\mycompany\personaldiarymanager\gui\EntryBrowserController.class
+com\mycompany\personaldiarymanager\utils\FileUtils.class
+com\mycompany\personaldiarymanager\gui\EntryEditorController.class
